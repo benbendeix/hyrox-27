@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>HYROX 27</title>
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HYROX 27">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="shell.css">
+</head>
+<body>
+<form id="lock" hidden>
+  <img src="assets/icon-192.png" alt="" width="92" height="92">
+  <h1>HYROX 27</h1>
+  <p>Gib deinen Schlüssel ein. Das ist nur beim ersten Start nötig.</p>
+  <input id="key" type="text" aria-label="Schlüssel" placeholder="Schlüssel einfügen" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false">
+  <button type="submit">Entsperren</button>
+  <p id="err" role="alert"></p>
+</form>
+<main id="app"></main>
+<nav id="tabs" aria-label="Hauptnavigation" hidden></nav>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
